@@ -46,6 +46,15 @@ This is my fun corner of the internet. In a professional environment I will neve
 
 ---
 
+### Specialization (more like non-specialization)
+We do not specialize in security, security should be a feature. We realized that people started misunderstanding that Smiduweorc focuses on security because projects like lacewing, antlion-lacewing and cephalote exist. Again those only exist to reduce our workload.
+
+We more so specialize in making things easier for ourselves.
+
+> Smiduweorc is actually only ran by 1 person, but the code comes from projects from friends and myself writing code that became so repetitive we thought should become standalone libs.
+> Yes, they are aware of this and approved the existence of it. I just happened to be the person we all agreed to maintain the projects for.
+> Yes, there are internal versions of our own libraries on our own hosted instances of nexus or gitlab.
+
 ### Indexing
 I was a bit reluctant, but the site is indexed on Google for now because of opportunities coming my way. Being findable is not advertising. I will take it down once I am done with that :C
 
