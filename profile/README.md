@@ -73,6 +73,3 @@ We intend to properly migrate to github at some point for proper provenance and 
 ### Wrappers
 [sceathweorc](https://sceathweorc.github.io/)
 [sceathweorc-gh](https://github.com/sceathweorc)
-
-### Velocity and Maintanence
-Some projects have a high velocity because we realize repetitive problems worth addressing. For us this is usually a copy and paste over to our libs from our codebase. Some acknowledgements tho, lacewing is a personal failure and the versions moved way too fast. (it went from a library that was supposed to help manage writing service layers for users and auth easier, got rescoped to auth only and then actually ended up in a v1. At some point we needed to work on something with FAPI compliance, but we realized that v1 had peer unfriendly contracts and errors were not well structure for that so we had to refactor, resulting in v2. V3 was a correctness fix and was the first time we properly looked at everything for DX. We are devs with opinions building things out to match our opinions and to make things easier, according to us. So yeah this was one thing that was kinda contradictory, but is more so a learning point.)
