@@ -9,7 +9,7 @@ Make something -> runs into problem and need tool -> finds tool to solve problem
 ---
 
 ## Why insects?
-They are funny but specialized and can be surprisingly effective.
+They are funny, tiny but specialized and can be surprisingly effective.
 
 ---
 
@@ -54,6 +54,9 @@ We more so specialize in making things easier for ourselves.
 > Smiduweorc is actually only ran by 1 person, but the code comes from projects from friends and myself writing code that became so repetitive we thought should become standalone libs.
 > Yes, they are aware of this and approved the existence of it. I just happened to be the person we all agreed to maintain the projects for.
 > Yes, there are internal versions of our own libraries on our own hosted instances of nexus or gitlab.
+
+### Community
+We are not anti-community, we just aren't trying to establish one. (we are moreso reactive to this instead of proactive. We are not trying to look for users but if people find this useful, it signals to us that our projects make sense.)
 
 ### Indexing
 I was a bit reluctant, but the site is indexed on Google for now because of opportunities coming my way. Being findable is not advertising. I will take it down once I am done with that :C
